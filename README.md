@@ -59,7 +59,7 @@ The project used exploratory analysis, statistical relationships, visualisations
 - `README.md` — Career portfolio overview.
 - `interview_prep.md` — Technical interview preparation and STAR stories.
 - `mock_interview_reflection.md` — Mock interview reflection and improvement plan.
-- `cv/` — Professional CV (to be added).
+- cv/Deirdre_Sifuna_CV.pdf — Professional CV with a Data Analytics Projects section
 
 ## Professional Links
 

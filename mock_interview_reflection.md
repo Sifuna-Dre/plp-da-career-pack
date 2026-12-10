@@ -1,7 +1,7 @@
 # MOCK INTERVIEW REFLECTION
 **Candidate:** Deirdre Sifuna  
 **Interview date:** 9 December 2026  
-**Interview format:** Practice interview with ChatGPT  
+**Interview format:** Practice interview with Partner 
 **Target role:** Entry-Level Data Analyst
 
 ## 1. Purpose of the Practice Interview

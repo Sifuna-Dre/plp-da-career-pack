@@ -65,6 +65,7 @@ The project used exploratory analysis, statistical relationships, visualisations
 
 - **GitHub:** [Sifuna-Dre](https://github.com/Sifuna-Dre)
 - **LinkedIn:** [Deirdre Sifuna](https://www.linkedin.com/in/deirdre-marcela)
+- **LinkedIn capstone post:** https://lnkd.in/p/dc-VYBMg
 
 ## Career Development Goals
 
